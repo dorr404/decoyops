@@ -1,0 +1,11 @@
+[Unit]
+Description=DecoyOps Auto-Blocker — run every 10 minutes
+Requires=decoyops-autoblock.service
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=10min
+Unit=decoyops-autoblock.service
+
+[Install]
+WantedBy=timers.target

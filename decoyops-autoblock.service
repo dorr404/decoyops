@@ -1,0 +1,11 @@
+[Unit]
+Description=DecoyOps Auto-Blocker
+After=network.target decoyops.service
+
+[Service]
+Type=oneshot
+User=media
+WorkingDirectory=/home/media/decoyops-platform
+ExecStart=/home/media/decoyops-platform/venv/bin/python3 /home/media/decoyops-platform/autoblock.py
+StandardOutput=journal
+StandardError=journal
